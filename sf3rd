@@ -1,0 +1,21 @@
+<html> 
+<head> 
+<style> 
+body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; } 
+#game { width: 100vw; height: 100vh; } 
+</style> 
+</head> 
+<body> 
+<div id="game"></div> 
+<script> 
+EJS_player = "#game"; 
+EJS_core = "fbneo"; 
+EJS_gameName = "Street Fighter III: 3rd Strike"; 
+EJS_color = "#ff0000"; 
+EJS_startOnLoaded = true; 
+EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/"; 
+EJS_gameUrl = "https://www.dropbox.com/scl/fi/6mqxhqp6zouha75sk1rfp/sfiii3.zip?rlkey=garmn43co9zodlcy2axg698dq&st=xm9cjwav&dl=1"; 
+</script> 
+<script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script> 
+</body> 
+</html>
